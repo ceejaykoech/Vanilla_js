@@ -6,7 +6,18 @@
     <title>js</title>
 </head>
 <body>
+
+    <div class="main_container">
+       <div> <h1 id="title">Oval</h1>
+        <h3 id="student">Students</h3></div>
+
+        <div> <h1 id="title1">Oval</h1>
+        <h3 id="student1">Students</h3></div>
+
+    </div>
     <h1 id="first">Hello world!</h1>
+
+
     <p id="second">
         Javascript is awesome!It makes web development fun.
     </p>
@@ -32,10 +43,27 @@
 </script>
     <script>
         
-document.getElementById("first").innerHTML="Hello,JavaScript!"; 
-document.getElementById("prac").innerText="Javascript enables one to make changes on html instead of css."
-document.getElementById("reasons").innerHTML="Javascript creates attractive websites,it runs in web browsers,it is also fast and efficient."
+        
+let hello= document.getElementById("first")
+hello.innerHTML="Hello,JavaScript!"; 
 
+let title= document.getElementById("title")
+title.innerHTML="Oval JavaScript Practice";
+const second= document.getElementById("second")
+second.innerHTML="Learning javascript is awesome!It enables developers to create websites."
+second.innertHTML="Learning javascript is awesome"
+//let prac= document.getElementById("prac").innerText="Javascript enables one to make changes on html instead of css."
+//let reasons= document.getElementById("reasons").innerHTML="Javascript creates attractive websites,it runs in web browsers,it is also fast and efficient."
+
+hello.style.color ="blue";
+hello.style.backgroundColor="red";
+hello.style.border="2px solid black";
+hello.style.padding="10px";
+hello.style.fontSize="30px";
+hello.style.width="400px";
+title.style.color="red";
+
+oval[0].style.backgroundColor="green";
     </script>
 </body>
 </html>               
