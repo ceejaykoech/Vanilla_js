@@ -1,0 +1,52 @@
+<body>
+    <link rel="stylesheet" href="index.css">
+    <div class="container">
+        <div class="calculator">
+
+            <h1>Calculator</h1>
+
+            <div class="display">
+                <div class="expression" id="expression"></div>
+                <div class="result" id="result"></div>
+            </div>
+
+            <div class="button">
+
+                <button class="btn btn-clear span-two" onclick="clearALL()">AC</button>
+                <button class="btn-special" onclick="deletelast()">X</button>
+                <button class="btn-operator" onclick="appendop('/')">/<button>
+
+                        <button class="btn-number" onclick="appendNum('7')">7</button>
+                        <button class="btn-number" onclick="appendNum('8')">8</button>
+                        <button class="btn-number" onclick="appendNum('9')">9</button>
+                        <button class="btn-operator" onclick="appendop('')"></button>
+
+                        <button class="btn-number" onclick="appendNum('4')">4</button>
+                        <button class="btn-number" onclick="appendNum('5')">5</button>
+                        <button class="btn-number" onclick="appendNum('6')">6</button>
+                        <button class="btn-operator" onclick="appendop('-')">-</button>
+
+                        <button class="btn-number" onclick="appendNum('1')">1</button>
+                        <button class="btn-number" onclick="appendNum('2')">2</button>
+                        <button class="btn-number" onclick="appendNum('3')">3</button>
+                        <button class="btn-operator" onclick="appendop('+')">+</button>
+
+                        <button class="btn-special" onclick="togglesign()">+/</button>
+                        <button class="btn-number" onclick="appendNum('0')">0</button>
+                        <button class="btn-number" onclick="appendDot()">.</button>
+                        <button class="btn-equals" onclick="calculate()">=</button>
+
+            </div>
+
+        </div>
+        <div class="info-section">
+            <h2>How to Use</h2>
+            <ul>
+                <li>press number buttons to enter a value</li>
+                <li>press an operator (/,*,-,+) then enter another number</li>
+                <li>press <strong>=</strong> to see the result</li>
+                <li>press <strong>AC</strong> to clear everything</li>
+                <li>press <strong>X</strong> to delete the last character</li>
+            </ul>
+        </div>
+    </div>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+
+</style>
+</head>
+<body>
+<p id="demo"></p>
+<h1 id="num"></h1>
+<p id="test">
+
+  
+</p>
+<script>
+
+ /* let age = 70
+ if (age == 18){
+  alert("Ideal age")
+ } else if(age >= 50){
+  alert("Too Old")
+ }else{
+  alert("Child")
+ }
+ */
+// for loops
+const cars = ["BMW", "Volvo", "Saab", "Ford", "Fiat", "Audi"];// 5
+let text =""
+
+for( let i = 0; i < cars.length; i++){ // i< 5
+  text += cars[i] + "<br>"
+}
+document.getElementById("demo").innerHTML= text
+ 
+
+let number = ""
+for (let i = 0; i < 5; i++){
+  number += "Number is " + i + "<br>"
+}
+document.getElementById("num").innerHTML = number
+
+
+// while loops
+let test = ""
+let i = 0;
+while(i < 20){
+  test += "The number is "+ i + "<br>";
+  i++;
+}
+document.getElementById("test").innerHTML=test
+  
+
+</script>
+</body>
+</html>

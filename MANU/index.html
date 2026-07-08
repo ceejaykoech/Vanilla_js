@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    
+    <div class="background">
+        <div class="developer">
+            @CEEJAY**KOECH#
+    </div>
+    <div class="container_one">
+<h1 id="heading_one">JavaScript practice</h1>
+<p>
+    Applying javascript in coding is interesting ,it can perform both tasks for html and css.
+    In addition the use of javascript requires keeness and accuracy.
+</p>
+</div>
+<div class="container_two">
+<h2 id="heading_two">GOALS TO DO WITH JAVASCRIPT</h2>
+<P>
+        <ol>
+            <li>Be able to run web browsers.</li>
+            <li>Grab oppotunities offered by the top demand in todays industries.</li>
+            <li>Be able to use javascript inserver side applications. </li>
+        </ol>
+</P>
+</div>
+<div class="container_three">
+<h3 id="heading_three">Conclusion.</h3>
+<p>
+    Javascript is essential because it enables interactive web pages,
+    supports both front-end and back-end development.
+    it  is also used for building mordern web,mobile and desktop applications.
+    It is a fundamental tool for web development and it is also used in game development. 
+</p>
+</div>
+</div>
+<script>
+    document.getElementById("heading_one").innerHTML="Ceejay's JavaScript Practice.";
+    document.getElementById("heading_two").innerHTML="Goals to Achieve with JavaScript.";
+    document.getElementById("heading_three").innerHTML="Finalization.";
+
+    const developer= document.getElementsByClassName("developer");
+    developer[0].style.color="blue";
+    developer[0].style.fontSize="30px";
+    developer[0].style.fontWeight="bold";
+    developer[0].style.textAlign="center";
+    let bc= document.getElementsByClassName("background");
+    
+    let c_one= document.getElementsByClassName("container_one"); 
+    let c_two= document.getElementsByClassName("container_two");
+    let c_three= document.getElementsByClassName("container_three");
+    let h_one= document.getElementById("heading_one");
+    let h_two= document.getElementById("heading_two");
+    let h_three= document.getElementById("heading_three");
+
+    bc[0].style.backgroundColor="pink";
+    bc[0].style.border="2px solid black";
+    bc[0].style.width="50%";
+    bc[0].style.height="100%";
+    bc[0].style.padding="40px";
+    bc[0].style.borderRadius="20px";
+    bc[0].style.itemAlign="centre";
+    bc[0].style.margin="auto";
+
+    c_one[0].style.backgroundColor="maroon";
+    c_one[0].style.color="lightgrey";
+    h_one.style.color="white";
+    c_two[0].style.backgroundColor="lightgray";
+    h_two.style.color="black";
+    c_three[0].style.backgroundColor="lightblue";
+    h_three.style.color="black";
+
+    
+
+</script>
+   
+</body>
+</html>
